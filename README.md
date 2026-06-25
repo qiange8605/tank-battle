@@ -4,7 +4,7 @@
 
 ## 🎮 在线试玩
 
-👉 [点击这里在线游玩](https://你的用户名.github.io/tank-battle/)
+👉 [点击这里在线游玩](https://qiange8605.github.io/tank-battle/)
 
 ## 🕹️ 操作说明
 
